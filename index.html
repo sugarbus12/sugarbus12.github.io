@@ -1,0 +1,1255 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国际b站免费直接入口_弹幕视频观看指南_番剧动画与创作者频道</title>
+<meta name="description" content="国际b站免费直接入口相关视频内容导航，涵盖番剧动画、国创、纪录片、游戏实况与知识区创作者频道，整理本周更新条目、分类入口、观看顺序建议与常见问答，适合想找弹幕视频与分区内容的观众。">
+<meta name="keywords" content="弹幕视频,番剧动画,国创专区,游戏实况,知识区">
+<style>
+:root{
+  --bg:#f5f7fb;
+  --panel:#ffffff;
+  --panel-2:#eef2f9;
+  --ink:#1b2233;
+  --ink-2:#48566e;
+  --ink-3:#7b879c;
+  --line:#e0e6f0;
+  --brand:#0a84ff;
+  --brand-2:#ff5c8a;
+  --brand-3:#ffb020;
+  --brand-4:#16c79a;
+  --shadow:0 6px 20px rgba(20,35,70,.07);
+  --shadow-lg:0 14px 40px rgba(20,35,70,.12);
+  --r:14px;
+  --r-sm:9px;
+  --ann-h:38px;
+  --head-h:64px;
+  --sticky:calc(var(--ann-h) + var(--head-h));
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--font);font-size:15px;line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:800;letter-spacing:.2px}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+[id]{scroll-margin-top:calc(var(--sticky) + 14px)}
+
+/* ============ 公告条 ============ */
+.announce{
+  position:sticky;top:0;z-index:60;height:var(--ann-h);
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  background:linear-gradient(90deg,#101a2e,#1e2f52 45%,#0a84ff 130%);
+  color:#eaf1ff;font-size:12.5px;letter-spacing:.3px;
+  padding:0 16px;overflow:hidden;
+}
+.announce b{color:#ffd166;font-weight:800}
+.announce .dot{
+  width:7px;height:7px;border-radius:50%;background:var(--brand-4);
+  box-shadow:0 0 0 0 rgba(22,199,154,.7);animation:pulse 2s infinite;flex:none;
+}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(22,199,154,.6)}70%{box-shadow:0 0 0 7px rgba(22,199,154,0)}100%{box-shadow:0 0 0 0 rgba(22,199,154,0)}}
+.announce .txt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* ============ 页头 ============ */
+.header{
+  position:sticky;top:var(--ann-h);z-index:55;height:var(--head-h);
+  background:rgba(255,255,255,.92);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-in{
+  max-width:1360px;margin:0 auto;height:100%;padding:0 20px;
+  display:flex;align-items:center;gap:18px;
+}
+.logo{display:flex;align-items:center;gap:10px;flex:none}
+.logo svg{width:34px;height:34px;flex:none}
+.logo-txt{font-size:16.5px;font-weight:900;letter-spacing:.4px;white-space:nowrap}
+.logo-txt small{display:block;font-size:10px;font-weight:600;color:var(--ink-3);letter-spacing:1.6px;line-height:1}
+.nav{display:flex;align-items:center;gap:4px;margin-left:8px;flex:1;min-width:0;overflow:hidden}
+.nav a{
+  font-size:13.5px;font-weight:600;color:var(--ink-2);padding:7px 11px;border-radius:8px;
+  white-space:nowrap;transition:.18s;
+}
+.nav a:hover{background:var(--panel-2);color:var(--brand)}
+.head-tools{display:flex;align-items:center;gap:8px;flex:none}
+.search{
+  display:flex;align-items:center;gap:6px;background:var(--panel-2);
+  border:1px solid var(--line);border-radius:999px;padding:5px 6px 5px 12px;
+}
+.search input{
+  border:0;background:transparent;outline:none;font-size:13px;width:132px;color:var(--ink);
+}
+.search input::placeholder{color:var(--ink-3)}
+.search button{
+  border:0;cursor:pointer;background:var(--brand);color:#fff;font-size:12.5px;font-weight:700;
+  padding:5px 12px;border-radius:999px;transition:.18s;
+}
+.search button:hover{background:#0069d9}
+.btn-ghost{
+  font-size:13px;font-weight:700;color:var(--brand);border:1px solid #bcdcff;background:#eef7ff;
+  padding:7px 14px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:.18s;
+}
+.btn-ghost:hover{background:#ddedff}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 460px at 82% -10%,#dbe9ff 0%,transparent 60%),
+             radial-gradient(900px 480px at 8% 110%,#ffe4ee 0%,transparent 62%),
+             #fff;
+  border-bottom:1px solid var(--line);
+}
+.hero-in{
+  max-width:1360px;margin:0 auto;padding:52px 20px 46px;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;
+  color:#0a63c4;background:#e8f2ff;border:1px solid #c9e0ff;border-radius:999px;
+  padding:5px 13px;margin-bottom:16px;
+}
+.hero h1{
+  font-size:clamp(28px,3.6vw,44px);font-weight:900;letter-spacing:-.5px;
+  background:linear-gradient(96deg,#101a2e,#0a84ff 62%,#ff5c8a);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-lead{margin-top:16px;font-size:15.5px;color:var(--ink-2);max-width:560px;line-height:1.85}
+.hero-lead b{color:var(--ink);font-weight:800}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chip{
+  font-size:12.5px;font-weight:700;color:var(--ink-2);background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:6px 13px;box-shadow:var(--shadow);
+}
+.chip i{font-style:normal;color:var(--brand);font-weight:900;margin-right:4px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn-main{
+  display:inline-flex;align-items:center;gap:8px;background:linear-gradient(120deg,#0a84ff,#0064d6);
+  color:#fff;font-weight:800;font-size:14.5px;padding:12px 24px;border-radius:999px;
+  box-shadow:0 10px 24px rgba(10,132,255,.32);transition:.2s;border:0;cursor:pointer;
+}
+.btn-main:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(10,132,255,.4)}
+.btn-sub{
+  display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--ink);
+  font-weight:800;font-size:14.5px;padding:12px 22px;border-radius:999px;
+  border:1px solid var(--line);box-shadow:var(--shadow);transition:.2s;
+}
+.btn-sub:hover{border-color:#bcdcff;color:var(--brand)}
+
+/* 首屏视觉：播放器 + 弹幕 */
+.hero-visual{position:relative}
+.player{
+  position:relative;border-radius:20px;overflow:hidden;background:#0e1626;
+  box-shadow:var(--shadow-lg);border:1px solid #1d2a44;aspect-ratio:16/10;
+}
+.player svg{width:100%;height:100%;display:block}
+.danmu{
+  position:absolute;inset:0;pointer-events:none;overflow:hidden;
+}
+.danmu span{
+  position:absolute;white-space:nowrap;font-size:12px;font-weight:700;color:#fff;
+  background:rgba(10,20,40,.45);border-radius:999px;padding:2px 9px;
+  text-shadow:0 1px 2px rgba(0,0,0,.4);
+  animation:fly 13s linear infinite;
+}
+.danmu span:nth-child(1){top:14%;animation-duration:14s;animation-delay:0s}
+.danmu span:nth-child(2){top:26%;animation-duration:16s;animation-delay:-3s}
+.danmu span:nth-child(3){top:40%;animation-duration:15s;animation-delay:-7s}
+.danmu span:nth-child(4){top:54%;animation-duration:17s;animation-delay:-1.5s}
+.danmu span:nth-child(5){top:68%;animation-duration:14.5s;animation-delay:-9s}
+.danmu span:nth-child(6){top:80%;animation-duration:16.5s;animation-delay:-5s}
+@keyframes fly{from{transform:translateX(105%)}to{transform:translateX(-135%)}}
+.player-bar{
+  position:absolute;left:0;right:0;bottom:0;height:34px;display:flex;align-items:center;gap:8px;
+  padding:0 12px;background:linear-gradient(transparent,rgba(4,10,22,.82));color:#cfe0ff;font-size:11px;
+}
+.player-bar .track{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.24);position:relative}
+.player-bar .track::after{content:"";position:absolute;left:0;top:0;bottom:0;width:42%;border-radius:2px;background:var(--brand-2)}
+.float-card{
+  position:absolute;right:-8px;bottom:-26px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;box-shadow:var(--shadow-lg);padding:12px 15px;width:190px;
+}
+.float-card .fc-t{font-size:11px;font-weight:800;color:var(--brand);letter-spacing:1px}
+.float-card .fc-n{font-size:15px;font-weight:900;margin-top:2px}
+.float-card .fc-s{font-size:11.5px;color:var(--ink-3);margin-top:2px}
+
+/* ============ 布局 ============ */
+.wrap{max-width:1360px;margin:0 auto;padding:0 20px}
+.layout{
+  display:grid;grid-template-columns:190px minmax(0,1fr) 268px;gap:28px;
+  padding:34px 0 20px;align-items:start;
+}
+.side-left{position:sticky;top:calc(var(--sticky) + 16px)}
+.side-right{position:sticky;top:calc(var(--sticky) + 16px)}
+.main{min-width:0}
+
+/* 侧栏通用 */
+.panel{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  box-shadow:var(--shadow);padding:16px;
+}
+.panel + .panel{margin-top:16px}
+.panel-h{
+  font-size:12px;font-weight:900;letter-spacing:1.4px;color:var(--ink-3);
+  text-transform:uppercase;margin-bottom:12px;display:flex;align-items:center;gap:8px;
+}
+.panel-h::before{content:"";width:4px;height:14px;border-radius:2px;background:var(--brand);flex:none}
+/* 频道索引 */
+.chan-list{display:flex;flex-direction:column;gap:2px}
+.chan-list a{
+  display:flex;align-items:center;gap:9px;padding:8px 10px;border-radius:8px;
+  font-size:13.5px;font-weight:600;color:var(--ink-2);transition:.16s;
+}
+.chan-list a:hover{background:#eef7ff;color:var(--brand)}
+.chan-list a em{
+  font-style:normal;font-size:10.5px;font-weight:800;color:var(--ink-3);
+  margin-left:auto;background:var(--panel-2);border-radius:5px;padding:1px 6px;
+}
+.chan-list .ico{width:16px;height:16px;flex:none;opacity:.85}
+
+/* 右栏热榜 */
+.rank-list{counter-reset:rk}
+.rank-list li{
+  counter-increment:rk;display:flex;gap:10px;align-items:flex-start;
+  padding:9px 0;border-bottom:1px dashed var(--line);font-size:13px;
+}
+.rank-list li:last-child{border-bottom:0}
+.rank-list li::before{
+  content:counter(rk);flex:none;width:19px;height:19px;border-radius:6px;
+  background:var(--panel-2);color:var(--ink-3);font-size:11px;font-weight:900;
+  display:flex;align-items:center;justify-content:center;margin-top:2px;
+}
+.rank-list li:nth-child(1)::before{background:#ffe9c9;color:#b06b00}
+.rank-list li:nth-child(2)::before{background:#e2ecff;color:#0a63c4}
+.rank-list li:nth-child(3)::before{background:#ffe1ea;color:#c02a55}
+.rank-list .rk-t{font-weight:700;color:var(--ink);line-height:1.5}
+.rank-list .rk-m{display:block;font-size:11.5px;color:var(--ink-3);font-weight:500;margin-top:1px}
+.timeline li{
+  position:relative;padding:0 0 15px 16px;border-left:2px solid var(--line);font-size:12.8px;
+}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-6px;top:5px;width:10px;height:10px;border-radius:50%;
+  background:#fff;border:2.5px solid var(--brand);
+}
+.timeline time{display:block;font-size:11px;font-weight:800;color:var(--brand);letter-spacing:.4px}
+.timeline .tl-t{font-weight:700;color:var(--ink);margin-top:1px}
+.timeline .tl-s{color:var(--ink-3);font-size:11.8px}
+
+/* ============ 板块通用 ============ */
+.sec{margin-bottom:42px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head h2{font-size:22px;letter-spacing:-.2px;display:flex;align-items:center;gap:10px}
+.sec-head h2::before{
+  content:"";width:5px;height:20px;border-radius:3px;flex:none;
+  background:linear-gradient(180deg,var(--brand),var(--brand-2));
+}
+.sec-head .sub{font-size:13px;color:var(--ink-3);font-weight:600;margin-bottom:2px}
+.sec-head .more{font-size:12.5px;font-weight:800;color:var(--brand);white-space:nowrap}
+.sec-head .more:hover{text-decoration:underline}
+
+/* 概览 */
+.overview{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  padding:24px 26px;box-shadow:var(--shadow);
+}
+.overview p{font-size:14.6px;color:var(--ink-2);line-height:1.92;margin-bottom:12px}
+.overview p:last-child{margin-bottom:0}
+.overview strong{color:var(--ink);font-weight:800}
+.ov-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.ov-stat{background:var(--panel-2);border-radius:var(--r-sm);padding:12px 14px}
+.ov-stat b{display:block;font-size:19px;font-weight:900;color:var(--brand);line-height:1.2}
+.ov-stat span{font-size:11.5px;color:var(--ink-3);font-weight:600}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  overflow:hidden;box-shadow:var(--shadow);transition:.2s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:#c9e0ff}
+.card .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--panel-2)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:.35s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .badge{
+  position:absolute;left:9px;top:9px;font-size:11px;font-weight:800;color:#fff;
+  background:rgba(10,20,40,.72);backdrop-filter:blur(4px);border-radius:6px;padding:3px 8px;
+}
+.card .score{
+  position:absolute;right:9px;bottom:9px;font-size:12px;font-weight:900;color:#fff;
+  background:linear-gradient(120deg,#ff5c8a,#ff8f5c);border-radius:7px;padding:2px 8px;
+}
+.card-body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card-body h3{font-size:15px;letter-spacing:0}
+.card-body .desc{font-size:12.8px;color:var(--ink-2);line-height:1.72;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tags span{
+  font-size:11px;font-weight:700;color:#0a63c4;background:#eaf4ff;
+  border-radius:5px;padding:2px 7px;
+}
+.tags span:nth-child(2n){color:#b03a63;background:#ffeef4}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  font-size:11.5px;color:var(--ink-3);font-weight:600;padding-top:6px;border-top:1px dashed var(--line);
+}
+.card-foot b{color:var(--brand-2);font-weight:800}
+
+/* 更新动态 */
+.update-list{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
+.update-list li{
+  display:grid;grid-template-columns:74px minmax(0,1fr) auto;gap:14px;align-items:center;
+  padding:13px 18px;border-bottom:1px solid var(--line);transition:.16s;
+}
+.update-list li:last-child{border-bottom:0}
+.update-list li:hover{background:#f7fbff}
+.update-list time{font-size:11.5px;font-weight:800;color:var(--brand);letter-spacing:.3px}
+.update-list .u-t{font-size:14px;font-weight:800;color:var(--ink)}
+.update-list .u-t i{font-style:normal;font-size:11px;font-weight:800;color:#b03a63;background:#ffeef4;border-radius:5px;padding:1px 6px;margin-left:7px;vertical-align:1px}
+.update-list .u-s{font-size:12.4px;color:var(--ink-3);margin-top:1px;line-height:1.6}
+.update-list .u-b{
+  font-size:11.5px;font-weight:800;color:var(--ink-2);background:var(--panel-2);
+  border-radius:999px;padding:4px 11px;white-space:nowrap;
+}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat{
+  display:block;background:var(--panel);border:1px solid var(--line);border-radius:var(--r-sm);
+  padding:14px 14px 13px;transition:.18s;box-shadow:var(--shadow);
+}
+.cat:hover{border-color:var(--brand);background:#f6fbff;transform:translateY(-2px)}
+.cat .c-ico{width:26px;height:26px;border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:8px;background:#eaf4ff;color:var(--brand)}
+.cat:nth-child(2n) .c-ico{background:#ffeef4;color:#d1426f}
+.cat:nth-child(3n) .c-ico{background:#fff5e0;color:#b87800}
+.cat:nth-child(4n) .c-ico{background:#e4fbf3;color:#0a9c78}
+.cat b{display:block;font-size:14px;font-weight:800}
+.cat span{display:block;font-size:11.8px;color:var(--ink-3);margin-top:2px;line-height:1.6}
+
+/* 深度解析 */
+.article{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  padding:30px 34px;box-shadow:var(--shadow);
+}
+.article h2{font-size:23px;margin-bottom:6px}
+.article .art-lead{font-size:13px;color:var(--ink-3);font-weight:600;margin-bottom:22px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.article h3{font-size:17px;margin:26px 0 10px;padding-left:12px;position:relative}
+.article h3::before{
+  content:"";position:absolute;left:0;top:6px;bottom:6px;width:4px;border-radius:2px;
+  background:linear-gradient(180deg,var(--brand),var(--brand-2));
+}
+.article p{font-size:14.6px;color:var(--ink-2);line-height:1.95;margin-bottom:12px}
+.article strong{color:var(--ink);font-weight:800}
+.article ul{margin:6px 0 14px;display:flex;flex-direction:column;gap:8px}
+.article ul li{
+  font-size:14px;color:var(--ink-2);line-height:1.8;padding-left:20px;position:relative;
+}
+.article ul li::before{
+  content:"";position:absolute;left:5px;top:10px;width:6px;height:6px;border-radius:2px;
+  background:var(--brand);opacity:.7;
+}
+.article ul li b{color:var(--ink)}
+.callout{
+  background:linear-gradient(120deg,#f2f8ff,#fff4f8);border:1px solid #d8e8ff;
+  border-radius:var(--r-sm);padding:14px 18px;font-size:13.6px;color:var(--ink-2);
+  line-height:1.85;margin:14px 0;
+}
+.callout b{color:#0a63c4}
+
+/* 体验指南 */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.step{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  padding:18px 16px;box-shadow:var(--shadow);position:relative;overflow:hidden;
+}
+.step::after{
+  content:attr(data-n);position:absolute;right:8px;top:-8px;font-size:52px;font-weight:900;
+  color:#eef3fb;line-height:1;pointer-events:none;
+}
+.step b{position:relative;display:block;font-size:14.5px;margin-bottom:6px}
+.step p{position:relative;font-size:12.8px;color:var(--ink-2);line-height:1.78}
+
+/* FAQ */
+.faq{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;list-style:none;padding:16px 20px;font-size:14.5px;font-weight:800;
+  display:flex;align-items:center;gap:11px;transition:.16s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{background:#f7fbff;color:var(--brand)}
+.faq summary .q{
+  flex:none;width:22px;height:22px;border-radius:7px;background:#eaf4ff;color:var(--brand);
+  font-size:11.5px;font-weight:900;display:flex;align-items:center;justify-content:center;
+}
+.faq summary .arw{margin-left:auto;font-size:12px;color:var(--ink-3);transition:.2s}
+.faq details[open] summary{color:var(--brand)}
+.faq details[open] summary .arw{transform:rotate(180deg)}
+.faq .ans{padding:0 20px 18px 53px;font-size:13.8px;color:var(--ink-2);line-height:1.9}
+.faq .ans b{color:var(--ink)}
+
+/* 评论 */
+.cmt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cmt{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r-sm);
+  padding:14px 16px;box-shadow:var(--shadow);
+}
+.cmt-h{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+.avatar{
+  width:28px;height:28px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:900;color:#fff;letter-spacing:.5px;
+}
+.cmt-h .nm{font-size:13px;font-weight:800}
+.cmt-h .tm{margin-left:auto;font-size:11px;color:var(--ink-3)}
+.cmt p{font-size:13px;color:var(--ink-2);line-height:1.8}
+.cmt p b{color:#0a63c4;font-weight:700}
+
+/* 资讯 */
+.news-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.news{
+  display:flex;gap:13px;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--r);padding:12px;box-shadow:var(--shadow);transition:.18s;
+}
+.news:hover{border-color:#c9e0ff;transform:translateY(-2px)}
+.news img{width:104px;height:78px;object-fit:cover;border-radius:9px;flex:none}
+.news .n-b{min-width:0}
+.news h3{font-size:14px;line-height:1.55;margin-bottom:4px}
+.news .n-d{font-size:11px;font-weight:800;color:var(--brand);letter-spacing:.3px}
+.news .n-s{font-size:12.2px;color:var(--ink-3);line-height:1.7;margin-top:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+/* 相关推荐 标签索引 */
+.rel-wrap{display:flex;flex-wrap:wrap;gap:9px}
+.rel{
+  display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:700;color:var(--ink-2);
+  background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:8px 15px;
+  box-shadow:var(--shadow);transition:.18s;
+}
+.rel:hover{border-color:var(--brand);color:var(--brand);background:#f6fbff}
+.rel i{font-style:normal;font-size:11px;font-weight:800;color:var(--ink-3)}
+
+/* 榜单/证言 双块 */
+.duo{display:grid;grid-template-columns:1.05fr .95fr;gap:16px}
+.rank-board{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:18px 20px}
+.rank-board ol{counter-reset:r2;display:flex;flex-direction:column;gap:0}
+.rank-board ol li{
+  counter-increment:r2;display:flex;align-items:center;gap:12px;padding:10px 0;
+  border-bottom:1px dashed var(--line);font-size:13.4px;
+}
+.rank-board ol li:last-child{border-bottom:0}
+.rank-board ol li::before{
+  content:counter(r2);flex:none;width:22px;height:22px;border-radius:7px;background:var(--panel-2);
+  color:var(--ink-3);font-size:11.5px;font-weight:900;display:flex;align-items:center;justify-content:center;
+}
+.rank-board ol li:nth-child(-n+3)::before{background:linear-gradient(120deg,#0a84ff,#54b0ff);color:#fff}
+.rank-board .r-t{font-weight:700;min-width:0;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank-board .r-v{font-size:12px;font-weight:800;color:var(--brand-2);flex:none}
+.quotes{background:linear-gradient(150deg,#101a2e,#1d2f52 70%,#123a6b);border-radius:var(--r);padding:22px;color:#dbe6fa;box-shadow:var(--shadow-lg)}
+.quotes .q-h{font-size:12px;font-weight:900;letter-spacing:1.6px;color:#7fb2ff;margin-bottom:14px}
+.quote{padding:13px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:13.2px;line-height:1.85}
+.quote:last-child{border-bottom:0;padding-bottom:0}
+.quote b{color:#fff;font-weight:800;display:block;font-size:13.4px;margin-bottom:3px}
+.quote span{color:#93a9c9;font-size:11.5px}
+.quote p{color:#c5d4ea;margin-top:4px}
+
+/* ============ 页尾 ============ */
+.footer{background:#0d1526;color:#a9b8cf;margin-top:44px;padding:44px 0 26px}
+.footer-in{max-width:1360px;margin:0 auto;padding:0 20px}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.f-brand .logo-txt{color:#fff}
+.f-brand .logo-txt small{color:#6b7f9c}
+.f-brand p{font-size:12.8px;line-height:1.85;margin-top:12px;color:#8b9db8;max-width:300px}
+.f-col h4{font-size:12.5px;font-weight:900;color:#fff;letter-spacing:1px;margin-bottom:12px}
+.f-col a{display:block;font-size:12.8px;color:#93a5c0;padding:4px 0;transition:.16s}
+.f-col a:hover{color:#7fb2ff}
+.f-note{
+  margin-top:34px;padding-top:18px;border-top:1px solid rgba(255,255,255,.09);
+  display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between;
+  font-size:11.6px;color:#6b7f9c;line-height:1.7;
+}
+.f-note a{color:#93a5c0}
+.f-note a:hover{color:#7fb2ff}
+
+/* 搜索无结果 */
+.no-result{
+  display:none;padding:16px;background:#fff6f8;border:1px dashed #ffc3d3;border-radius:10px;
+  font-size:13.5px;color:#b03a63;font-weight:600;margin-top:12px;
+}
+.no-result.on{display:block}
+.hide{display:none !important}
+
+/* ============ 响应式 ============ */
+@media (max-width:1180px){
+  .layout{grid-template-columns:170px minmax(0,1fr) 240px;gap:22px}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ov-stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:1024px){
+  .nav{display:none}
+  .layout{grid-template-columns:minmax(0,1fr) 250px;gap:22px}
+  .side-left{position:static;grid-column:1/-1;order:-1}
+  .side-left .panel{padding:12px}
+  .chan-list{flex-direction:row;flex-wrap:wrap;gap:6px}
+  .chan-list a{padding:6px 12px;background:var(--panel-2);border-radius:999px;font-size:12.5px}
+  .chan-list a em{display:none}
+  .hero-in{grid-template-columns:1fr;gap:34px;padding:40px 20px}
+  .hero-visual{max-width:520px}
+  .side-right{position:static}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .duo{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+  .layout{grid-template-columns:minmax(0,1fr)}
+  .side-right{grid-column:1/-1}
+  .side-right .panel + .panel{margin-top:14px}
+  .news-list{grid-template-columns:1fr}
+  .f-grid{grid-template-columns:1fr 1fr;gap:24px}
+}
+@media (max-width:740px){
+  :root{--head-h:58px;--ann-h:34px}
+  .announce{font-size:11.5px;gap:7px;padding:0 10px}
+  .header-in{padding:0 14px;gap:10px}
+  .logo-txt{font-size:14.5px}
+  .logo-txt small{display:none}
+  .search input{width:88px;font-size:12px}
+  .btn-ghost{display:none}
+  .wrap,.hero-in,.footer-in{padding-left:14px;padding-right:14px}
+  .layout{padding-top:22px;gap:20px}
+  .hero h1{font-size:26px}
+  .hero-lead{font-size:14px}
+  .float-card{position:static;margin-top:14px;width:auto}
+  .card-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cmt-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .article{padding:22px 18px}
+  .overview{padding:18px}
+  .update-list li{grid-template-columns:minmax(0,1fr) auto;gap:6px 10px;padding:12px 14px}
+  .update-list time{grid-column:1/-1;font-size:11px}
+  .f-grid{grid-template-columns:1fr;gap:20px}
+  .f-note{justify-content:flex-start}
+  .sec-head h2{font-size:19px}
+}
+@media (prefers-reduced-motion:reduce){
+  .danmu span{animation:none;display:none}
+  *{transition:none !important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="announce" role="status" aria-label="站内更新公告">
+  <span class="dot" aria-hidden="true"></span>
+  <span class="txt"><b>11 月 25 日更新</b>：本周新增 12 部番剧与 8 个创作者频道，国创区《雾海列车》第 9 集已上线，知识区“弹幕里的物理课”开放回放</span>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="header">
+  <div class="header-in">
+    <a class="logo" href="/#top" aria-label="国际b站免费直接入口 首页">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <rect x="2" y="7" width="36" height="26" rx="8" fill="#0a84ff"/>
+        <path d="M13 5.5l4.5 4.5h5L27 5.5" stroke="#0a84ff" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+        <rect x="9" y="14" width="9" height="6" rx="2.4" fill="#fff"/>
+        <rect x="22" y="14" width="9" height="6" rx="2.4" fill="#fff"/>
+        <circle cx="13.5" cy="17" r="1.9" fill="#0a84ff"/>
+        <circle cx="26.5" cy="17" r="1.9" fill="#0a84ff"/>
+        <rect x="15" y="25" width="10" height="2.6" rx="1.3" fill="#ffd166"/>
+      </svg>
+      <span class="logo-txt">国际b站免费直接入口<small>DANMU VIDEO HUB</small></span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="/#channel">频道索引</a>
+      <a href="/#featured">番剧精选</a>
+      <a href="/#updates">今日更新</a>
+      <a href="/#category">分类入口</a>
+      <a href="/#insight">深度解析</a>
+      <a href="/#faq">常见问答</a>
+      <a href="/#news">相关资讯</a>
+    </nav>
+    <div class="head-tools">
+      <div class="search" role="search">
+        <input id="q" type="search" placeholder="搜条目 / 频道" aria-label="搜索本站条目与频道">
+        <button type="button" id="qBtn">查找</button>
+      </div>
+      <button class="btn-ghost" type="button" id="liveBtn">今晚 20:00 直播</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="hero-in">
+      <div>
+        <span class="hero-tag">番剧 · 国创 · 纪录片 · 游戏 · 知识 · 生活</span>
+        <h1>国际b站免费直接入口</h1>
+        <p class="hero-lead">
+          一个以<b>弹幕视频</b>为核心的观看入口导航：把番剧动画、国创专区、纪录片、游戏实况、知识区与生活区的内容按条目整理清楚。今天更新 12 部作品与 8 个创作者频道，每个条目都标出集数、更新时间与弹幕热度，方便按类型挑片、按顺序追更。
+        </p>
+        <div class="hero-meta">
+          <span class="chip"><i>12</i>本周新增条目</span>
+          <span class="chip"><i>8</i>创作者频道开播</span>
+          <span class="chip"><i>4.9</i>观众综合评分</span>
+          <span class="chip"><i>09:30</i>今日最近更新</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn-main" href="/#featured">进入番剧精选</a>
+          <a class="btn-sub" href="/#updates">看今天更新了什么</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="player" role="img" aria-label="弹幕播放器示意画面：雾海列车第9集">
+          <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#16233d"/><stop offset="1" stop-color="#2b4570"/>
+              </linearGradient>
+              <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#1c3f66"/><stop offset="1" stop-color="#0d2038"/>
+              </linearGradient>
+            </defs>
+            <rect width="640" height="400" fill="url(#sky)"/>
+            <circle cx="500" cy="86" r="40" fill="#ffe9a8" opacity=".85"/>
+            <circle cx="500" cy="86" r="62" fill="#ffe9a8" opacity=".14"/>
+            <path d="M0 250 Q120 214 240 246 T480 238 T640 254 V400 H0 Z" fill="url(#sea)"/>
+            <path d="M0 292 Q150 262 300 290 T640 284 V400 H0 Z" fill="#0a1a2e" opacity=".85"/>
+            <g stroke="#8fc2ff" stroke-width="2" fill="none" opacity=".55">
+              <path d="M60 330 h90"/><path d="M180 352 h120"/><path d="M380 336 h100"/><path d="M470 366 h110"/>
+            </g>
+            <g>
+              <rect x="92" y="150" width="200" height="96" rx="10" fill="#f2f6ff"/>
+              <rect x="92" y="150" width="200" height="20" rx="10" fill="#0a84ff"/>
+              <rect x="108" y="184" width="46" height="34" rx="4" fill="#9fc7ff"/>
+              <rect x="164" y="184" width="46" height="34" rx="4" fill="#9fc7ff"/>
+              <rect x="220" y="184" width="56" height="34" rx="4" fill="#cfe2ff"/>
+              <circle cx="118" cy="230" r="10" fill="#22364f"/><circle cx="266" cy="230" r="10" fill="#22364f"/>
+              <rect x="0" y="240" width="640" height="0" fill="none"/>
+            </g>
+            <g stroke="#5d8fc9" stroke-width="3" opacity=".7">
+              <path d="M0 250 h640"/>
+            </g>
+            <text x="34" y="60" fill="#cfe0ff" font-size="17" font-weight="700" font-family="sans-serif">EP.09 · 雾海列车</text>
+            <text x="34" y="86" fill="#7fa5d6" font-size="12" font-family="sans-serif">更新于 2026-11-25 09:30 · 弹幕 12.4 万</text>
+          </svg>
+          <div class="danmu" aria-hidden="true">
+            <span>这段转场太顶了</span>
+            <span>列车鸣笛好听</span>
+            <span>第 9 集终于等到</span>
+            <span>雾海的分镜绝了</span>
+            <span>这张地图有伏笔</span>
+            <span>前情回顾看懂了</span>
+          </div>
+          <div class="player-bar">
+            <span>09:30</span>
+            <span class="track"></span>
+            <span>24:16</span>
+          </div>
+        </div>
+        <div class="float-card">
+          <div class="fc-t">今日人气第一</div>
+          <div class="fc-n">雾海列车 EP.09</div>
+          <div class="fc-s">国创 · 弹幕 12.4 万 · 9.6 分</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="layout">
+
+      <!-- 左频道索引 -->
+      <aside class="side-left" id="channel">
+        <div class="panel">
+          <div class="panel-h">频道索引</div>
+          <nav class="chan-list" aria-label="频道索引导航">
+            <a href="/#featured"><svg class="ico" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><rect x="2" y="4" width="16" height="12" rx="3"/></svg>番剧动画<em>328</em></a>
+            <a href="/#featured"><svg class="ico" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 2l2.4 5 5.6.8-4 4 1 5.6-5-2.7-5 2.7 1-5.6-4-4 5.6-.8z"/></svg>国创专区<em>146</em></a>
+            <a href="/#category"><svg class="ico" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><circle cx="10" cy="10" r="7"/></svg>纪录片<em>92</em></a>
+            <a href="/#category"><svg class="ico" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><rect x="3" y="6" width="14" height="9" rx="4"/></svg>游戏实况<em>210</em></a>
+            <a href="/#insight"><svg class="ico" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4 3h9l3 3v11H4z"/></svg>知识区<em>174</em></a>
+            <a href="/#category"><svg class="ico" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M3 11l4-6 3 4 3-5 4 7v4H3z"/></svg>生活区<em>118</em></a>
+            <a href="/#news"><svg class="ico" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><rect x="3" y="4" width="14" height="12" rx="2"/></svg>音乐现场<em>86</em></a>
+            <a href="/#rank"><svg class="ico" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4 14V8h3v6zm5 0V4h3v10zm5 0v-4h3v4z"/></svg>虚拟主播<em>64</em></a>
+            <a href="/#guide"><svg class="ico" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><circle cx="10" cy="10" r="7"/><rect x="9" y="6" width="2" height="5"/></svg>电影解说<em>51</em></a>
+            <a href="/#comments"><svg class="ico" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M3 5h14v8H8l-5 4z"/></svg>弹幕社区<em>—</em></a>
+          </nav>
+        </div>
+        <div class="panel">
+          <div class="panel-h">本周焦点</div>
+          <p style="font-size:12.8px;color:var(--ink-2);line-height:1.85">
+            《雾海列车》第 9 集揭开地图伏笔；知识区“弹幕里的物理课”开放回放；虚拟主播区 11 月 25 日晚 20:00 联合歌会。
+          </p>
+        </div>
+      </aside>
+
+      <!-- 主内容 -->
+      <div class="main">
+
+        <!-- 1 主题领域概览 -->
+        <section class="sec" id="overview">
+          <div class="sec-head">
+            <h2>这个入口里都有什么内容</h2>
+            <span class="sub">先看清分区结构，再决定从哪一类开始看</span>
+          </div>
+          <div class="overview">
+            <p>
+              以弹幕视频为载体的内容体系，大体分成六条主线：<strong>番剧动画</strong>（日本当季新番与经典补番）、<strong>国创专区</strong>（国产动画与原创短剧）、<strong>纪录片</strong>（自然、历史、社会观察）、<strong>游戏实况</strong>（速通、攻略、联机）、<strong>知识区</strong>（科普、人文、技能课）、<strong>生活与音乐</strong>（美食、旅行、现场演出）。每条主线下面还有更细的分类，比如番剧再分恋爱、热血、悬疑、日常；游戏再分单机、手游、竞技。
+            </p>
+            <p>
+              当前值得关注的具体内容：国创《雾海列车》更新到第 9 集，地图伏笔开始回收；番剧《深夜面包店 第二季》第 6 集上线，属于慢节奏治愈类；纪录片《冰层之下》第 3 集讲北极科考站越冬；游戏实况区“速通档案”系列更新了《遗迹回廊》Any% 路线；知识区“弹幕里的物理课”第 12 讲讨论抛体运动。这些条目都在 11 月 25 日前后有更新。
+            </p>
+            <p>
+              这类内容的共同点是<strong>弹幕参与感强</strong>：同一集里，观众会针对分镜、台词、伏笔实时留言，形成二次解读。因此挑选条目时，除了看评分，还要看弹幕密度和评论区讨论质量——弹幕厚的地方，往往说明这一集有值得回看的细节。
+            </p>
+            <div class="ov-stats" aria-label="站内条目统计">
+              <div class="ov-stat"><b>1,269</b><span>在架条目总数</span></div>
+              <div class="ov-stat"><b>12</b><span>本周新增条目</span></div>
+              <div class="ov-stat"><b>8</b><span>新开创作者频道</span></div>
+              <div class="ov-stat"><b>09:30</b><span>今日最近更新时间</span></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2 精选内容推荐 -->
+        <section class="sec" id="featured">
+          <div class="sec-head">
+            <h2>番剧与国创精选条目</h2>
+            <a class="more" href="/#updates">查看全部更新 →</a>
+          </div>
+          <div class="card-grid" id="cardGrid">
+
+            <article class="card">
+              <div class="thumb">
+                <img src="https://picsum.photos/seed/wuhai-lieche09/400/300" width="400" height="300" loading="lazy" alt="雾海列车第9集剧照：夜色中的海上列车">
+                <span class="badge">国创</span><span class="score">9.6</span>
+              </div>
+              <div class="card-body">
+                <h3>雾海列车 第 9 集</h3>
+                <div class="tags"><span>悬疑</span><span>蒸汽朋克</span><span>原创动画</span></div>
+                <p class="desc">列车驶入终年不散的雾区，主角在第 8 集捡到的旧地图在这一集对上坐标。分镜从俯视切到舱内长镜头，信息密度高，适合连看两遍。</p>
+                <div class="card-foot"><span>更新于 11-25 09:30</span><b>弹幕 12.4 万</b></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="thumb">
+                <img src="https://picsum.photos/seed/shenye-mianbaodian06/400/300" width="400" height="300" loading="lazy" alt="深夜面包店第二季第6集剧照：暖光下的面包柜">
+                <span class="badge">番剧</span><span class="score">9.2</span>
+              </div>
+              <div class="card-body">
+                <h3>深夜面包店 第二季 第 6 集</h3>
+                <div class="tags"><span>治愈</span><span>日常</span><span>美食</span></div>
+                <p class="desc">单元剧结构，每集一位深夜客人。第 6 集讲一位跑夜班车的司机，面包师用咸味面包收尾，节奏慢但情绪扎实，适合睡前看。</p>
+                <div class="card-foot"><span>更新于 11-24 22:00</span><b>评分 9.2</b></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="thumb">
+                <img src="https://picsum.photos/seed/bingceng-zhixia03/400/300" width="400" height="300" loading="lazy" alt="纪录片冰层之下第3集画面：北极科考站雪原">
+                <span class="badge">纪录片</span><span class="score">9.4</span>
+              </div>
+              <div class="card-body">
+                <h3>冰层之下 第 3 集</h3>
+                <div class="tags"><span>自然</span><span>科考</span><span>北极</span></div>
+                <p class="desc">记录北极科考站越冬队的三个月，第 3 集拍的是极夜里的设备维护与心理调适，没有过多配乐，环境音真实，适合戴耳机看。</p>
+                <div class="card-foot"><span>更新于 11-23 20:00</span><b>评分 9.4</b></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="thumb">
+                <img src="https://picsum.photos/seed/yiji-huilan-sutong/400/300" width="400" height="300" loading="lazy" alt="游戏实况速通档案：遗迹回廊关卡画面">
+                <span class="badge">游戏实况</span><span class="score">8.9</span>
+              </div>
+              <div class="card-body">
+                <h3>速通档案：《遗迹回廊》Any%</h3>
+                <div class="tags"><span>速通</span><span>单机</span><span>路线拆解</span></div>
+                <p class="desc">把 1 小时 12 分的通关路线拆成 6 段，逐段讲卡点、跳跃帧和道具取舍。第 4 段的穿墙技巧有慢放对照，新手也能看懂。</p>
+                <div class="card-foot"><span>更新于 11-22 19:10</span><b>播放 86 万</b></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="thumb">
+                <img src="https://picsum.photos/seed/danmu-wulike12/400/300" width="400" height="300" loading="lazy" alt="知识区弹幕里的物理课第12讲画面：抛体运动示意">
+                <span class="badge">知识区</span><span class="score">9.1</span>
+              </div>
+              <div class="card-body">
+                <h3>弹幕里的物理课 第 12 讲</h3>
+                <div class="tags"><span>科普</span><span>力学</span><span>弹幕互动</span></div>
+                <p class="desc">用番剧里的跳跃镜头讲抛体运动，把弹幕里常见的“这不科学”逐条拿出来算。第 12 讲讨论初速度与落点误差，公式推导不超过三步。</p>
+                <div class="card-foot"><span>更新于 11-21 21:00</span><b>收藏 3.2 万</b></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="thumb">
+                <img src="https://picsum.photos/seed/xuni-gehui1125/400/300" width="400" height="300" loading="lazy" alt="虚拟主播联合歌会海报：舞台灯光与麦克风">
+                <span class="badge">虚拟主播</span><span class="score">8.7</span>
+              </div>
+              <div class="card-body">
+                <h3>虚拟主播联合歌会 11·25 场</h3>
+                <div class="tags"><span>直播</span><span>音乐现场</span><span>联动</span></div>
+                <p class="desc">六位虚拟主播接力演唱，每人两首原创加一首翻唱。今晚 20:00 开播，节目单已放出，第 3 位嘉宾的曲目单里有老番主题曲。</p>
+                <div class="card-foot"><span>今晚 20:00 开播</span><b>预约 4.8 万</b></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="thumb">
+                <img src="https://picsum.photos/seed/meishi-jiexiang08/400/300" width="400" height="300" loading="lazy" alt="生活区街巷食记第8集画面：夜市摊位热气">
+                <span class="badge">生活区</span><span class="score">8.8</span>
+              </div>
+              <div class="card-body">
+                <h3>街巷食记 第 8 集：凌晨四点的面摊</h3>
+                <div class="tags"><span>美食</span><span>城市记录</span><span>深夜</span></div>
+                <p class="desc">跟拍一家只开到早上六点的面摊，第 8 集拍的是备料与第一锅汤。没有旁白，靠环境声和老板的方言对话推进，看完会饿。</p>
+                <div class="card-foot"><span>更新于 11-20 18:40</span><b>播放 52 万</b></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="thumb">
+                <img src="https://picsum.photos/seed/dianying-jieshuo-31/400/300" width="400" height="300" loading="lazy" alt="电影解说栏目画面：放映机光束与银幕">
+                <span class="badge">电影解说</span><span class="score">8.5</span>
+              </div>
+              <div class="card-body">
+                <h3>三十分钟看懂《雾港旧事》</h3>
+                <div class="tags"><span>悬疑片</span><span>拉片</span><span>叙事结构</span></div>
+                <p class="desc">按时间线重排这部双线叙事的老片，把两条线的交叉点标在第 12、21、34 分钟。适合先看原片再回来看拆解。</p>
+                <div class="card-foot"><span>更新于 11-19 20:30</span><b>播放 121 万</b></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="thumb">
+                <img src="https://picsum.photos/seed/guochuang-qingnian04/400/300" width="400" height="300" loading="lazy" alt="国创青年计划第4集画面：手绘分镜稿">
+                <span class="badge">国创</span><span class="score">8.9</span>
+              </div>
+              <div class="card-body">
+                <h3>国创青年计划 第 4 集</h3>
+                <div class="tags"><span>原创短片</span><span>幕后</span><span>分镜</span></div>
+                <p class="desc">四位新导演各交一部 8 分钟短片，第 4 集附导演自述与分镜稿对照，能看到从文字到画面的取舍过程，对做动画的人有用。</p>
+                <div class="card-foot"><span>更新于 11-18 19:00</span><b>评分 8.9</b></div>
+              </div>
+            </article>
+
+          </div>
+          <div class="no-result" id="noResult">没有找到匹配的条目，试试“列车”“面包店”“速通”“物理课”这类更短的关键词。</div>
+        </section>
+
+        <!-- 3 最新更新 -->
+        <section class="sec" id="updates">
+          <div class="sec-head">
+            <h2>今天与本周的更新动态</h2>
+            <span class="sub">按更新时间倒序，含集数、直播与规则变化</span>
+          </div>
+          <ul class="update-list">
+            <li><time datetime="2026-11-25T09:30">今天 09:30</time><div><div class="u-t">雾海列车 第 9 集<i>国创</i></div><div class="u-s">地图坐标对上第 8 集伏笔，全集 24 分 16 秒，片尾有 30 秒彩蛋。</div></div><span class="u-b">已上线</span></li>
+            <li><time datetime="2026-11-25T08:10">今天 08:10</time><div><div class="u-t">弹幕社区分区规则调整<i>公告</i></div><div class="u-s">番剧区新增“剧透折叠”默认开启，第 1 集弹幕不再默认展示结局讨论。</div></div><span class="u-b">已生效</span></li>
+            <li><time datetime="2026-11-24T22:00">昨天 22:00</time><div><div class="u-t">深夜面包店 第二季 第 6 集<i>番剧</i></div><div class="u-s">单元剧第 6 位客人是夜班司机，本集时长 23 分钟，无片头。</div></div><span class="u-b">已上线</span></li>
+            <li><time datetime="2026-11-24T20:00">昨天 20:00</time><div><div class="u-t">冰层之下 第 3 集<i>纪录片</i></div><div class="u-s">北极科考站越冬篇，含 12 分钟未剪辑的极夜设备维护实录。</div></div><span class="u-b">已上线</span></li>
+            <li><time datetime="2026-11-24T12:00">昨天 12:00</time><div><div class="u-t">速通档案：《遗迹回廊》Any%<i>游戏</i></div><div class="u-s">路线更新至 1 小时 12 分 04 秒，第 4 段穿墙技巧加慢放对照。</div></div><span class="u-b">已更新</span></li>
+            <li><time datetime="2026-11-23T21:30">11 月 23 日</time><div><div class="u-t">弹幕里的物理课 第 12 讲<i>知识</i></div><div class="u-s">讨论抛体运动的初速度与落点误差，配套习题 6 道已放出。</div></div><span class="u-b">回放可看</span></li>
+            <li><time datetime="2026-11-23T19:00">11 月 23 日</time><div><div class="u-t">国创青年计划 第 4 集<i>国创</i></div><div class="u-s">四部 8 分钟原创短片加导演自述，附完整分镜稿对照。</div></div><span class="u-b">已上线</span></li>
+            <li><time datetime="2026-11-22T20:00">11 月 22 日</time><div><div class="u-t">虚拟主播联合歌会 11·25 场<i>直播</i></div><div class="u-s">节目单公布，六位嘉宾接力，今晚 20:00 开播前 10 分钟开放弹幕点歌。</div></div><span class="u-b">今晚开播</span></li>
+            <li><time datetime="2026-11-21T18:00">11 月 21 日</time><div><div class="u-t">街巷食记 第 8 集<i>生活</i></div><div class="u-s">凌晨四点的面摊，全片无旁白，收录老板方言原声。</div></div><span class="u-b">已上线</span></li>
+            <li><time datetime="2026-11-20T19:30">11 月 20 日</time><div><div class="u-t">三十分钟看懂《雾港旧事》<i>解说</i></div><div class="u-s">双线叙事重排，标注三个交叉时间点，附原片关键帧对照。</div></div><span class="u-b">已上线</span></li>
+          </ul>
+        </section>
+
+        <!-- 4 分类入口 -->
+        <section class="sec" id="category">
+          <div class="sec-head">
+            <h2>按类型进入的八个分类</h2>
+            <span class="sub">点分类名可直接筛选下方条目与频道</span>
+          </div>
+          <div class="cat-grid">
+            <a class="cat" href="/#featured"><span class="c-ico" aria-hidden="true">◐</span><b>番剧动画</b><span>当季新番与经典补番，按集更新</span></a>
+            <a class="cat" href="/#featured"><span class="c-ico" aria-hidden="true">◆</span><b>国创专区</b><span>国产动画、原创短片与幕后</span></a>
+            <a class="cat" href="/#insight"><span class="c-ico" aria-hidden="true">●</span><b>知识科普</b><span>物理、人文、技能课，可回放</span></a>
+            <a class="cat" href="/#updates"><span class="c-ico" aria-hidden="true">▲</span><b>游戏速通</b><span>Any%、路线拆解与卡点讲解</span></a>
+            <a class="cat" href="/#updates"><span class="c-ico" aria-hidden="true">■</span><b>纪录片</b><span>自然、科考与社会观察长片</span></a>
+            <a class="cat" href="/#news"><span class="c-ico" aria-hidden="true">✦</span><b>音乐现场</b><span>虚拟主播歌会与线下演出回放</span></a>
+            <a class="cat" href="/#comments"><span class="c-ico" aria-hidden="true">✚</span><b>美食生活</b><span>街巷食记、城市记录与日常</span></a>
+            <a class="cat" href="/#rank"><span class="c-ico" aria-hidden="true">▣</span><b>电影解说</b><span>拉片、时间线重排与结构拆解</span></a>
+          </div>
+        </section>
+
+        <!-- 5 深度解析 -->
+        <section class="sec" id="insight">
+          <div class="sec-head">
+            <h2>不同类型条目该怎么挑</h2>
+            <span class="sub">从更新节奏、弹幕密度与集数结构三个维度判断</span>
+          </div>
+          <div class="article">
+            <p class="art-lead">同一批更新里，有的适合连看，有的适合单集拆解。下面按类型讲清差异，并给出可操作的判断依据。</p>
+
+            <h3>番剧动画：先看更新节奏，再看集数结构</h3>
+            <p>
+              当季番剧分“周更”和“一次性放出”两种。<strong>周更</strong>的好处是弹幕会随剧情推进逐集累积，看到第 6 集时，前几集的关键弹幕已经被顶到显眼位置，等于多了一层集体解读；坏处是断点明显，遇到慢热作品容易弃。像《深夜面包店 第二季》这种单元剧，每集独立，周更影响不大，任意一集都能入。
+            </p>
+            <p>
+              判断一部番值不值得追，先看这三项：
+            </p>
+            <ul>
+              <li><b>单集时长与片头情况</b>：23 分钟标准长度、有无片头，直接决定连看的疲劳度。</li>
+              <li><b>弹幕密度曲线</b>：如果第 1 集弹幕集中在片尾，说明观众是看完才讨论，剧透风险低。</li>
+              <li><b>原作与原创</b>：原创动画的伏笔回收更依赖单集信息，改编作可以对照原作判断删改。</li>
+            </ul>
+
+            <h3>国创专区：看制作班底与分镜稿</h3>
+            <p>
+              国创区这两年最大的变化是<strong>幕后内容前置</strong>——很多作品在上线同期放出分镜稿、设定集和导演自述。《雾海列车》第 9 集的地图伏笔，在官方放出的分镜稿里能看到第 3 集就已画出坐标，这类信息在主片里不显眼，配合幕后看会清晰很多。《国创青年计划》则直接把四部 8 分钟短片的文字稿和成片并排放，适合想了解“从文字到画面”取舍过程的人。
+            </p>
+            <div class="callout">
+              <b>实用判断：</b>国创条目如果同时提供分镜稿或导演自述，优先看带幕后的一版；如果只有成片，先看第 1 集前 3 分钟的分镜密度，镜头切换过慢往往意味着预算集中在中后段。
+            </div>
+
+            <h3>游戏实况：速通与攻略是两种看法</h3>
+            <p>
+              <strong>速通</strong>看的是路线与稳定性，重点在卡点处理和时间损失；<strong>攻略</strong>看的是可复现性，重点是每一步的触发条件。《速通档案：遗迹回廊 Any%》把 1 小时 12 分拆成 6 段，第 4 段的穿墙技巧给了慢放对照，这是速通类内容里少见的“教学化”处理。看速通时建议先看分段目录，再挑自己卡住的那一段，不必从头看到尾。
+            </p>
+            <p>
+              对比同类条目时可以问三个问题：路线版本号是多少、有没有时间戳目录、卡点是否给出手柄或键鼠的操作差异。三项齐全的，通常制作更认真。
+            </p>
+
+            <h3>知识区与纪录片：先确认信息源</h3>
+            <p>
+              《弹幕里的物理课》这类内容的价值在于<strong>把观众熟悉的画面当例题</strong>，第 12 讲用番剧跳跃镜头讲抛体运动，公式推导控制在三步内，配套 6 道习题。看这类视频，先拉到中段看有没有给出前提条件，再决定是否回看开头。纪录片《冰层之下》第 3 集则相反，信息密度低但环境音完整，适合整段看完，不建议跳看。
+            </p>
+            <ul>
+              <li><b>知识区</b>：看是否有习题、参考书目或时间戳，有则说明作者预期观众会回查。</li>
+              <li><b>纪录片</b>：看是否有未剪辑片段，长镜头越多，越适合完整观看。</li>
+              <li><b>电影解说</b>：看是否标注原片时间点，标了时间点的拆解可信度更高，方便对照原片。</li>
+            </ul>
+            <p>
+              最后一条通用原则：同一主题下，优先选择<strong>更新日期在 11 月内且评论区有具体讨论</strong>的条目。评论区里出现具体集数、具体镜头、具体时间点的讨论，比“好看”“神作”这类评价更有参考价值。
+            </p>
+          </div>
+        </section>
+
+        <!-- 6 体验指南 -->
+        <section class="sec" id="guide">
+          <div class="sec-head">
+            <h2>观看顺序与投入判断</h2>
+            <span class="sub">从零开始接触弹幕视频的四步路径</span>
+          </div>
+          <div class="steps">
+            <div class="step" data-n="1">
+              <b>第一步：先定类型</b>
+              <p>想放松就进番剧的治愈与日常分类，想动脑就进知识区或悬疑类。类型定错，再好的条目也看不进去。</p>
+            </div>
+            <div class="step" data-n="2">
+              <b>第二步：看单集结构</b>
+              <p>单元剧可任意入集，连续剧必须从第 1 集开始。看简介里的“单元剧”“连续剧情”标注，能省下大量试错时间。</p>
+            </div>
+            <div class="step" data-n="3">
+              <b>第三步：判断投入成本</b>
+              <p>23 分钟一集、12 集一季，约 4.6 小时；纪录片单集 45 分钟以上。先按总时长排序，再决定这周看哪部。</p>
+            </div>
+            <div class="step" data-n="4">
+              <b>第四步：开弹幕再看一遍</b>
+              <p>第一遍关弹幕看剧情，第二遍开弹幕看细节。剧透折叠开启后，第 1 集的结局讨论会被收进折叠区。</p>
+            </div>
+          </div>
+          <div class="callout" style="margin-top:16px">
+            <b>比较同类条目的三个问题：</b>① 更新是否稳定（周更 / 一次性放出）；② 是否有幕后或分镜稿可对照；③ 评论区是否出现具体集数与镜头讨论。三项都满足的条目，通常值得优先投入时间。
+          </div>
+        </section>
+
+        <!-- 7 FAQ -->
+        <section class="sec" id="faq">
+          <div class="sec-head">
+            <h2>常见问答</h2>
+            <span class="sub">关于更新、分类与观看顺序的高频问题</span>
+          </div>
+          <div class="faq">
+            <details open>
+              <summary><span class="q">Q</span>番剧一般多久更新一集？<span class="arw" aria-hidden="true">▾</span></summary>
+              <div class="ans">当季番剧以<b>周更</b>为主，固定在同一星期几更新，单集 23 分钟左右；少数作品一次性放出全季。国创区部分作品是双周更，具体以条目页的“更新于”时间为准，比如《雾海列车》第 9 集更新于 11 月 25 日 09:30。</div>
+            </details>
+            <details>
+              <summary><span class="q">Q</span>番剧和国创专区有什么区别？<span class="arw" aria-hidden="true">▾</span></summary>
+              <div class="ans">番剧动画主要指日本当季新番与经典补番，国创专区是国产动画与原创短片。两者在分镜语言和更新节奏上不同：国创更常配套放出分镜稿、设定集和导演自述，适合想看制作过程的人；番剧则以原作改编为主，适合对照原作判断删改。</div>
+            </details>
+            <details>
+              <summary><span class="q">Q</span>第一次接触，从哪个条目开始看比较好？<span class="arw" aria-hidden="true">▾</span></summary>
+              <div class="ans">建议从<b>单元剧</b>入手，比如《深夜面包店 第二季》，每集独立，任意一集都能看，不用补前情。如果偏好信息密度高的，可以看《雾海列车》第 1 到 3 集，先判断是否接受它的叙事节奏，再决定追不追。</div>
+            </details>
+            <details>
+              <summary><span class="q">Q</span>速通视频和攻略视频该怎么选？<span class="arw" aria-hidden="true">▾</span></summary>
+              <div class="ans">想了解一条路线能跑多快，看<b>速通</b>，重点在卡点处理与时间损失；想自己复现操作，看<b>攻略</b>，重点在触发条件与操作设备差异。速通类建议先看分段目录再挑段看，攻略类建议从头按顺序看。</div>
+            </details>
+            <details>
+              <summary><span class="q">Q</span>知识区的评判标准通常是什么？<span class="arw" aria-hidden="true">▾</span></summary>
+              <div class="ans">主要看三点：<b>是否给出前提条件</b>、<b>是否有习题或参考书目</b>、<b>是否标注时间戳</b>。以《弹幕里的物理课》第 12 讲为例，公式推导控制在三步内，并配了 6 道习题，这类结构说明作者预期观众会回查，可信度相对更高。</div>
+            </details>
+            <details>
+              <summary><span class="q">Q</span>开弹幕会不会被剧透？<span class="arw" aria-hidden="true">▾</span></summary>
+              <div class="ans">11 月 25 日起，番剧区默认开启<b>剧透折叠</b>，第 1 集的结局讨论会收进折叠区，需要手动展开。仍建议第一遍关弹幕看剧情，第二遍再开弹幕看细节，这样既不丢信息，也不影响首次观看体验。</div>
+            </details>
+          </div>
+        </section>
+
+        <!-- 8 用户评论 -->
+        <section class="sec" id="comments">
+          <div class="sec-head">
+            <h2>观众在讨论什么</h2>
+            <span class="sub">来自条目评论区与弹幕社区的近期留言</span>
+          </div>
+          <div class="cmt-grid">
+            <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#0a84ff">林</span><span class="nm">林间有雾</span><span class="tm">今天 10:12</span></div><p><b>雾海列车第 9 集</b>的地图对上了，我回去翻第 3 集分镜稿，坐标真的早就画了，这种伏笔回收很舒服。</p></div>
+            <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#ff5c8a">苏</span><span class="nm">苏打气泡水</span><span class="tm">今天 09:58</span></div><p>深夜面包店第 6 集看哭了，夜班司机那段没什么台词，就靠面包柜的暖光和背景音，节奏很稳。</p></div>
+            <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#16c79a">陈</span><span class="nm">陈年键盘</span><span class="tm">昨天 23:20</span></div><p>速通档案第 4 段穿墙给了慢放，这点很良心。之前看别的版本只有结果没有过程，学不会。</p></div>
+            <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#ffb020">阿</span><span class="nm">阿岚不熬夜</span><span class="tm">昨天 22:41</span></div><p>冰层之下第 3 集我戴耳机看的，极夜设备维护那段环境音很真实，但前半段节奏确实偏慢，需要耐心。</p></div>
+            <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#7a6cf0">周</span><span class="nm">周更追番人</span><span class="tm">昨天 21:05</span></div><p>剧透折叠默认开启之后体验好多了，之前第一集弹幕直接说结局，很影响首次观看。</p></div>
+            <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#0a84ff">何</span><span class="nm">何处有风</span><span class="tm">昨天 20:33</span></div><p>物理课第 12 讲的习题我做了，第三题和番剧里的跳跃镜头用的是同一组数据，挺巧的。</p></div>
+            <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#ff5c8a">唐</span><span class="nm">糖霜小圆</span><span class="tm">11 月 24 日</span></div><p>虚拟主播联合歌会节目单出了，第 3 位嘉宾唱老番主题曲，这个安排我买账，今晚蹲直播。</p></div>
+            <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#16c79a">吴</span><span class="nm">吴钩霜雪</span><span class="tm">11 月 24 日</span></div><p>雾港旧事的解说标了时间点，我对着原片三个交叉点看了一遍，确实比按顺序看清晰。</p></div>
+            <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#ffb020">李</span><span class="nm">李子树下</span><span class="tm">11 月 23 日</span></div><p>街巷食记第 8 集没有旁白这点很好，老板方言原声听着舒服，就是凌晨四点的画面有点晃。</p></div>
+            <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#7a6cf0">赵</span><span class="nm">赵小满</span><span class="tm">11 月 23 日</span></div><p>国创青年计划第 4 集的分镜稿对照很有用，能看到成片里删掉的两场戏，理解导演取舍。</p></div>
+            <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#0a84ff">郑</span><span class="nm">郑在补番</span><span class="tm">11 月 22 日</span></div><p>深夜面包店第二季整体比第一季慢，第 4 集之后才好起来，新观众建议从第 4 集开始试。</p></div>
+            <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#ff5c8a">冯</span><span class="nm">冯七</span><span class="tm">11 月 22 日</span></div><p>速通路线版本更新到 1 小时 12 分 04 秒了，我按第 5 段的道具取舍试了一次，确实省两分钟。</p></div>
+            <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#16c79a">许</span><span class="nm">许愿不加班</span><span class="tm">11 月 21 日</span></div><p>物理课这类视频建议配时间戳，第 12 讲中段推导我回看了三次，有目录会方便很多。</p></div>
+            <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#ffb020">韩</span><span class="nm">韩梅梅看片</span><span class="tm">11 月 21 日</span></div><p>冰层之下第 3 集如果能加一点科考队员的日常会更完整，现在偏重设备维护，人物略少。</p></div>
+          </div>
+        </section>
+
+        <!-- 9 相关资讯 -->
+        <section class="sec" id="news">
+          <div class="sec-head">
+            <h2>相关资讯</h2>
+            <span class="sub">条目上线、规则调整与社区讨论焦点</span>
+          </div>
+          <div class="news-list">
+            <article class="news">
+              <img src="https://picsum.photos/seed/wuhai-xinwen/600/400" width="600" height="400" loading="lazy" alt="雾海列车第9集上线相关资讯配图：雾中列车">
+              <div class="n-b"><div class="n-d">2026-11-25</div><h3>《雾海列车》第 9 集上线，地图伏笔回收</h3><div class="n-s">官方同步放出第 3 集分镜稿，坐标在第 3 集已出现，评论区讨论集中在时间线排序。</div></div>
+            </article>
+            <article class="news">
+              <img src="https://picsum.photos/seed/danmu-guize1125/600/400" width="600" height="400" loading="lazy" alt="弹幕社区规则调整相关资讯配图：界面弹幕层">
+              <div class="n-b"><div class="n-d">2026-11-25</div><h3>番剧区剧透折叠默认开启，第 1 集不再显示结局讨论</h3><div class="n-s">规则调整于今日 08:10 生效，观众可手动展开折叠区，历史弹幕同步适用。</div></div>
+            </article>
+            <article class="news">
+              <img src="https://picsum.photos/seed/xuni-gehui-xinwen/600/400" width="600" height="400" loading="lazy" alt="虚拟主播联合歌会节目单公布配图：舞台灯光">
+              <div class="n-b"><div class="n-d">2026-11-22</div><h3>虚拟主播联合歌会节目单公布，11·25 晚 20:00 开播</h3><div class="n-s">六位嘉宾接力演唱，每人两首原创加一首翻唱，开播前 10 分钟开放弹幕点歌。</div></div>
+            </article>
+            <article class="news">
+              <img src="https://picsum.photos/seed/sutong-luxian-update/600/400" width="600" height="400" loading="lazy" alt="遗迹回廊速通路线更新配图：游戏场景">
+              <div class="n-b"><div class="n-d">2026-11-24</div><h3>《遗迹回廊》Any% 路线更新至 1 小时 12 分 04 秒</h3><div class="n-s">第 4 段穿墙技巧加入慢放对照，速通档案系列同步更新分段目录与时间戳。</div></div>
+            </article>
+            <article class="news">
+              <img src="https://picsum.photos/seed/guochuang-qingnian-xinwen/600/400" width="600" height="400" loading="lazy" alt="国创青年计划第4集上线配图：手绘分镜">
+              <div class="n-b"><div class="n-d">2026-11-23</div><h3>国创青年计划第 4 集上线，四部原创短片加导演自述</h3><div class="n-s">每部短片 8 分钟，附完整分镜稿对照，社区讨论集中在第二部短片的结尾处理。</div></div>
+            </article>
+            <article class="news">
+              <img src="https://picsum.photos/seed/bingceng-zhixia-xinwen/600/400" width="600" height="400" loading="lazy" alt="冰层之下第3集上线配图：北极雪原">
+              <div class="n-b"><div class="n-d">2026-11-24</div><h3>《冰层之下》第 3 集上线，收录极夜设备维护实录</h3><div class="n-s">含 12 分钟未剪辑片段，环境音完整，适合戴耳机完整观看，评论区讨论科考队员心理调适。</div></div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 10 相关推荐 -->
+        <section class="sec" id="related">
+          <div class="sec-head">
+            <h2>延伸方向</h2>
+            <span class="sub">与当前热门条目相关的类型与主题索引</span>
+          </div>
+          <div class="rel-wrap">
+            <a class="rel" href="/#featured">蒸汽朋克分镜拆解 <i>12 条</i></a>
+            <a class="rel" href="/#featured">单元剧治愈番补番顺序 <i>24 条</i></a>
+            <a class="rel" href="/#insight">抛体运动与动画物理 <i>9 条</i></a>
+            <a class="rel" href="/#updates">Any% 速通路线合集 <i>18 条</i></a>
+            <a class="rel" href="/#news">虚拟主播原创曲现场 <i>15 条</i></a>
+            <a class="rel" href="/#comments">城市深夜题材纪录片 <i>11 条</i></a>
+            <a class="rel" href="/#related">双线叙事电影拉片 <i>7 条</i></a>
+            <a class="rel" href="/#guide">国创幕后与分镜稿 <i>21 条</i></a>
+          </div>
+        </section>
+
+        <!-- 11 补充板块：榜单 + 创作者证言 -->
+        <section class="sec" id="rank">
+          <div class="sec-head">
+            <h2>本周条目榜与创作者说法</h2>
+            <span class="sub">按 11 月 18 日至 25 日综合热度排序</span>
+          </div>
+          <div class="duo">
+            <div class="rank-board">
+              <ol>
+                <li><span class="r-t">雾海列车 第 9 集</span><span class="r-v">9.6 分</span></li>
+                <li><span class="r-t">冰层之下 第 3 集</span><span class="r-v">9.4 分</span></li>
+                <li><span class="r-t">深夜面包店 第二季 第 6 集</span><span class="r-v">9.2 分</span></li>
+                <li><span class="r-t">弹幕里的物理课 第 12 讲</span><span class="r-v">9.1 分</span></li>
+                <li><span class="r-t">速通档案：遗迹回廊 Any%</span><span class="r-v">8.9 分</span></li>
+                <li><span class="r-t">国创青年计划 第 4 集</span><span class="r-v">8.9 分</span></li>
+                <li><span class="r-t">街巷食记 第 8 集</span><span class="r-v">8.8 分</span></li>
+                <li><span class="r-t">虚拟主播联合歌会 11·25 场</span><span class="r-v">8.7 分</span></li>
+              </ol>
+            </div>
+            <div class="quotes">
+              <div class="q-h">创作者怎么说</div>
+              <div class="quote">
+                <b>《雾海列车》分镜组</b>
+                <span>国创 · 2026-11-25</span>
+                <p>“地图在第 3 集就画好了，第 9 集只是把它翻出来。观众回去翻分镜稿能对上坐标，这是我们最想看到的效果。”</p>
+              </div>
+              <div class="quote">
+                <b>“弹幕里的物理课”主理人</b>
+                <span>知识区 · 2026-11-23</span>
+                <p>“每讲配 6 道题，是因为公式推导只有三步，剩下的要靠自己算一遍才记得住。”</p>
+              </div>
+              <div class="quote">
+                <b>速通档案作者</b>
+                <span>游戏区 · 2026-11-24</span>
+                <p>“第 4 段加慢放，是因为穿墙的帧数窗口太窄，光看结果学不会，必须拆到帧。”</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- 右辅助栏 -->
+      <aside class="side-right">
+        <div class="panel">
+          <div class="panel-h">实时热度榜</div>
+          <ol class="rank-list">
+            <li><div><span class="rk-t">雾海列车 第 9 集</span><span class="rk-m">国创 · 弹幕 12.4 万</span></div></li>
+            <li><div><span class="rk-t">深夜面包店 第二季 第 6 集</span><span class="rk-m">番剧 · 评分 9.2</span></div></li>
+            <li><div><span class="rk-t">冰层之下 第 3 集</span><span class="rk-m">纪录片 · 收藏 2.1 万</span></div></li>
+            <li><div><span class="rk-t">速通档案：遗迹回廊</span><span class="rk-m">游戏 · 播放 86 万</span></div></li>
+            <li><div><span class="rk-t">弹幕里的物理课 第 12 讲</span><span class="rk-m">知识 · 收藏 3.2 万</span></div></li>
+            <li><div><span class="rk-t">虚拟主播联合歌会</span><span class="rk-m">直播 · 预约 4.8 万</span></div></li>
+            <li><div><span class="rk-t">街巷食记 第 8 集</span><span class="rk-m">生活 · 播放 52 万</span></div></li>
+            <li><div><span class="rk-t">三十分钟看懂《雾港旧事》</span><span class="rk-m">解说 · 播放 121 万</span></div></li>
+          </ol>
+        </div>
+        <div class="panel">
+          <div class="panel-h">今日时间线</div>
+          <ul class="timeline">
+            <li><time>09:30</time><div class="tl-t">雾海列车 EP.09 上线</div><div class="tl-s">片尾 30 秒彩蛋</div></li>
+            <li><time>08:10</time><div class="tl-t">剧透折叠规则生效</div><div class="tl-s">番剧区默认开启</div></li>
+            <li><time>20:00</time><div class="tl-t">虚拟主播联合歌会开播</div><div class="tl-s">六位嘉宾接力</div></li>
+            <li><time>21:00</time><div class="tl-t">物理课第 12 讲答疑</div><div class="tl-s">评论区集中回复</div></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <div class="panel-h">分区速览</div>
+          <div class="tags" style="gap:7px">
+            <span>番剧</span><span>国创</span><span>纪录片</span><span>游戏实况</span><span>知识区</span><span>生活区</span><span>音乐现场</span><span>虚拟主播</span><span>电影解说</span><span>弹幕社区</span>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</main>
+
+<!-- 页尾 -->
+<footer class="footer">
+  <div class="footer-in">
+    <div class="f-grid">
+      <div class="f-brand">
+        <a class="logo" href="/#top" aria-label="返回顶部">
+          <svg viewBox="0 0 40 40" aria-hidden="true" style="width:32px;height:32px">
+            <rect x="2" y="7" width="36" height="26" rx="8" fill="#0a84ff"/>
+            <path d="M13 5.5l4.5 4.5h5L27 5.5" stroke="#0a84ff" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+            <rect x="9" y="14" width="9" height="6" rx="2.4" fill="#fff"/>
+            <rect x="22" y="14" width="9" height="6" rx="2.4" fill="#fff"/>
+            <circle cx="13.5" cy="17" r="1.9" fill="#0a84ff"/>
+            <circle cx="26.5" cy="17" r="1.9" fill="#0a84ff"/>
+            <rect x="15" y="25" width="10" height="2.6" rx="1.3" fill="#ffd166"/>
+          </svg>
+          <span class="logo-txt">国际b站免费直接入口<small>DANMU VIDEO HUB</small></span>
+        </a>
+        <p>以弹幕视频为核心的条目导航：番剧、国创、纪录片、游戏实况、知识区与生活内容的更新追踪与观看顺序整理。所有条目信息按 2026 年 11 月 25 日前后更新情况整理。</p>
+      </div>
+      <div class="f-col">
+        <h4>内容分区</h4>
+        <a href="/#featured">番剧动画精选</a>
+        <a href="/#featured">国创专区</a>
+        <a href="/#updates">纪录片与科考</a>
+        <a href="/#updates">游戏速通档案</a>
+        <a href="/#insight">知识科普</a>
+      </div>
+      <div class="f-col">
+        <h4>观看指南</h4>
+        <a href="/#guide">观看顺序建议</a>
+        <a href="/#insight">类型差异解析</a>
+        <a href="/#faq">常见问答</a>
+        <a href="/#rank">本周条目榜</a>
+        <a href="/#comments">观众讨论</a>
+      </div>
+      <div class="f-col">
+        <h4>社区与资讯</h4>
+        <a href="/#news">相关资讯</a>
+        <a href="/#related">延伸方向</a>
+        <a href="/#updates">今日更新动态</a>
+        <a href="/#category">分类入口</a>
+        <a href="/#top">返回顶部</a>
+      </div>
+    </div>
+    <div class="f-note">
+      <span>内容条目、评分、弹幕数与播放量为示例数据，用于展示页面结构；日期以 2026 年 11 月 25 日为基准。</span>
+      <span>© 2026 国际b站免费直接入口 · 弹幕视频内容导航 · 本页为非官方内容整理页面</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var q = document.getElementById('q');
+  var btn = document.getElementById('qBtn');
+  var grid = document.getElementById('cardGrid');
+  var noRes = document.getElementById('noResult');
+  if(!grid) return;
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+
+  function run(){
+    var kw = (q && q.value ? q.value : '').trim().toLowerCase();
+    var hit = 0;
+    cards.forEach(function(c){
+      var txt = c.textContent.toLowerCase();
+      var ok = !kw || txt.indexOf(kw) !== -1;
+      c.classList.toggle('hide', !ok);
+      if(ok) hit++;
+    });
+    if(noRes) noRes.classList.toggle('on', kw !== '' && hit === 0);
+    if(kw !== '' && hit > 0 && grid){
+      var target = document.getElementById('featured');
+      if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  }
+
+  if(btn) btn.addEventListener('click', run);
+  if(q){
+    q.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); run(); } });
+    q.addEventListener('input', function(){ if(q.value.trim() === '') run(); });
+  }
+
+  var live = document.getElementById('liveBtn');
+  if(live){
+    live.addEventListener('click', function(){
+      var t = document.getElementById('updates');
+      if(t) t.scrollIntoView({behavior:'smooth', block:'start'});
+    });
+  }
+})();
+</script>
+</body>
+                                         </html>
